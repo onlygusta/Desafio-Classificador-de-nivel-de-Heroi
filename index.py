@@ -20,4 +20,4 @@ elif (xp >= 9001) and (xp <= 10000):
 elif xp >= 10001:
     nivel = "Radiante"
 
-print(f"O Herói de nome {nome} está no nível de {nivel}")
+print("O Herói de nome " + nome + " está no nível de " + nivel)
